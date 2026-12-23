@@ -13,6 +13,29 @@
 > [!NOTE]
 > **This add-on is in beta.** Every release is tested before it goes out, but a bug may still slip through. Found one? [Report it here](https://github.com/Flotsam-s-Companions/FlotsamsCompanions/issues/new) and say what you were doing when it happened. If you got an error, type `/klog` in game and include what it shows.
 
+## Screenshots
+
+<a href="images/world.jpg"><img src="images/world.jpg" alt="Quest tracker, minimap trail, target bar and party frame in the world" width="100%"></a>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="images/hub.jpg"><img src="images/hub.jpg" alt="Companion Hub" width="100%"></a><br><b>Companion Hub</b><br>Every guide and tool in one window.</td>
+<td width="50%" valign="top"><a href="images/journal.jpg"><img src="images/journal.jpg" alt="Companion Journal" width="100%"></a><br><b>Companion Journal</b><br>Dungeon bosses, their loot and what it's worth.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="images/bags.jpg"><img src="images/bags.jpg" alt="Companion Bags" width="100%"></a><br><b>Companion Bags</b><br>Prices on your items, with gear sets at the side.</td>
+<td width="50%" valign="top"><a href="images/map-pins.jpg"><img src="images/map-pins.jpg" alt="Map pins" width="100%"></a><br><b>Map pins</b><br>Click a trainer, bank or flight master to track it.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="images/monster-hunter.jpg"><img src="images/monster-hunter.jpg" alt="Monster Hunter" width="100%"></a><br><b>Monster Hunter</b><br>Solo mobs ranked by gold per hour.</td>
+<td width="50%" valign="top"><a href="images/mob-dex.jpg"><img src="images/mob-dex.jpg" alt="Mob-dex" width="100%"></a><br><b>Mob-dex</b><br>Every mob you've met, with its drops.</td>
+</tr>
+</table>
+
+<a href="images/themes.jpg"><img src="images/themes.jpg" alt="The same screen in five themes" width="100%"></a>
+
+<p align="center"><b>Themes</b><br>Same screen, five different looks. Click any picture to see it bigger.</p>
+
 ## Install
 
 **New here?**
