@@ -10,8 +10,8 @@
   <a href="https://github.com/Flotsam-s-Companions/FlotsamsCompanions/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-latest_version-c8922a?style=for-the-badge&labelColor=1b2a3a" alt="Download the latest version" height="48"></a>
 </p>
 
-> [!WARNING]
-> **This add-on is in beta, so expect some bugs.** Found one? [Report it here](https://github.com/Flotsam-s-Companions/FlotsamsCompanions/issues/new) and say what you were doing when it happened. If you got an error, type `/klog` in game and include what it shows.
+> [!NOTE]
+> **This add-on is in beta.** Every release is tested before it goes out, but a bug may still slip through. Found one? [Report it here](https://github.com/Flotsam-s-Companions/FlotsamsCompanions/issues/new) and say what you were doing when it happened. If you got an error, type `/klog` in game and include what it shows.
 
 ## Install
 
