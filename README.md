@@ -79,6 +79,8 @@ Don't want something? Switch it off and it doesn't load at all.
 
 ## Credits & license
 
+Beta testers and contributors: **Cigz**, **Berry** and **Aimshot**. Thank you!
+
 Made by Eversol. Released under the [GPL-3.0](LICENSE).
 
 Built with data and code from QuestieDB, OneForAll, Geared Forever and Carbonite (GPL) and OpenMap (MIT). The full list is in `CREDITS.txt` inside the add-on.
